@@ -2116,7 +2116,7 @@ fn render(args: &[String]) -> Res<()> {
             v.score.since = v.now - 40 * 86_400;
             v.score.tally = [t(61, 56, 63, 8), t(61, 49, 52, 6), t(58, 51, 60, 9), t(5, 3, 4, 2)];
         }
-        "update" => v.update = Some("0.1.1".into()),
+        "update" => v.update = Some("0.1.2".into()),
         "days" => v.days = true,
         "snow" => {
             v.state.form = Form::Snow;

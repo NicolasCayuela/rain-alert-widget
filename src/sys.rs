@@ -204,7 +204,7 @@ impl Settings {
             active: active.unwrap_or(0),
             places,
             window: (|| Some((v["x"].as_i64()? as i32, v["y"].as_i64()? as i32)))(),
-            zoom: v["zoom"].as_u64().map_or(8, |z| z.clamp(5, 10) as u8),
+            zoom: v["zoom"].as_u64().map_or(9, |z| z.clamp(5, 10) as u8),
             alerts: yes("alerts", true),
             approach: yes("approach", true),
             min_level: v["min_level"].as_u64().map_or(2, |f| f.clamp(2, 4) as u8),
