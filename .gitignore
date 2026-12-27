@@ -1,0 +1,17 @@
+/target
+# The program and what it writes next to itself.
+/pluie-widget.exe
+/icons
+/cache
+/score.json
+/score.tmp
+/learnt.json
+/learnt.tmp
+/settings.json
+/settings.tmp
+/settings.bak
+*.bad
+/pluie-widget.old
+/pluie-widget.new
+/reglages.json
+*.log
