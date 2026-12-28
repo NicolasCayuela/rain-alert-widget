@@ -29,8 +29,6 @@ On screen:
 2. Put it in a folder of its own and run it. It is not signed, so SmartScreen may complain.
 3. Click the place name to set where you are. The gear has the other settings, language included.
 
-The source here is version 0.1.2. The latest release is still 0.1.1, without the menu by the clock, the pin, the themes, the map to pick a place and the calmer rainy days. To have them now, build it yourself.
-
 Only tested on Windows 11.
 
 ## Build
